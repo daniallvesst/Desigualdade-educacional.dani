@@ -1,0 +1,1 @@
+# Desigualdade-educacional.dani
